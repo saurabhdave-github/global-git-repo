@@ -3,4 +3,4 @@
 # (pillar_merge_lists: True), so this one item sets the frequency for every watched file of every application.
 beacons:
   inotify:
-    - interval: 5
+    - interval: 10
