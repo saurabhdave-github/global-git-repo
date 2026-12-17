@@ -1,6 +1,6 @@
 # global-git-repo
 
-Pillar-only repo shared by every application.
+Pillar data and beacon modules shared by every application.
 
 | Use | Git source settings |
 |---|---|
